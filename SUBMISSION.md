@@ -1,4 +1,4 @@
-# Module 03 — CSS Final Submission
+# Module 03  CSS Final Submission
 Name: Shettima Abba
 GitHub repo: 
 https://github.com/shetimaabba/module03_assignment3.1
